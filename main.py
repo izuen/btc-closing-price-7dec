@@ -8,6 +8,8 @@ BTC ~$46,630 (CoinGecko) / ~$46,658 (Coinbase), up 5.5% in 24 hours.
 """
 import os
 
+# The gate counts characters, not bytes, so len() on the str is the check.
+
 PRICE = "$47,100"
 REASON = (
     "Bitcoin is up 5.5% in 24 hours after bouncing off $44,000 support, "
